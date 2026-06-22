@@ -1,0 +1,4 @@
+rule build
+    command = $in -o $out -I./include -L./x64 -lWebView2Loader -lole32 -lversion -lshlwapi -luser32 -lgdi32 -mwindows
+
+build main.exe: build main.cpp
